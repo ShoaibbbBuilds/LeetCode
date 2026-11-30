@@ -66,37 +66,69 @@
     "title": "Running Sum of 1d Array"
   },
   "383-ransom-note": {
+    "difficulty": "Easy",
     "folder": "383-ransom-note",
-    "solutions": {
-      "cpp": {
-        "lang_display": "C++",
-        "file": "solution.cpp",
-        "runtime": "9 ms",
-        "runtime_pct": null,
-        "memory": "12.6 MB",
-        "memory_pct": null,
-        "solved_at": "2026-11-03",
-        "submitted": "2026-11-03 14:26 UTC"
-      }
-    },
+    "frontend_id": "383",
+    "lang_display": "C++",
     "meta": {
-      "frontend_id": "383",
-      "title": "Ransom Note",
-      "slug": "ransom-note",
       "difficulty": "Easy",
+      "frontend_id": "383",
+      "slug": "ransom-note",
       "tags": [
         "Hash Table",
         "String",
         "Counting"
       ],
+      "title": "Ransom Note",
       "url": "https://leetcode.com/problems/ransom-note/"
     },
-    "statement_md": "Given two strings `ransomNote` and `magazine`, return `true`*if*`ransomNote`*can be constructed by using the letters from*`magazine`*and*`false`*otherwise*.\n\n\n\nEach letter in `magazine` can only be used once in `ransomNote`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: ransomNote = \"a\", magazine = \"b\"\nOutput: false\n```\n\n**Example 2:**\n\n\n\n```\nInput: ransomNote = \"aa\", magazine = \"ab\"\nOutput: false\n```\n\n**Example 3:**\n\n\n\n```\nInput: ransomNote = \"aa\", magazine = \"aab\"\nOutput: true\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= ransomNote.length, magazine.length <= 105`\n - `ransomNote` and `magazine` consist of lowercase English letters.",
-    "frontend_id": "383",
-    "title": "Ransom Note",
     "slug": "ransom-note",
+    "solutions": {
+      "cpp": {
+        "file": "solution.cpp",
+        "lang_display": "C++",
+        "memory": "12.6 MB",
+        "memory_pct": null,
+        "runtime": "9 ms",
+        "runtime_pct": null,
+        "solved_at": "2026-11-03",
+        "submitted": "2026-11-03 14:26 UTC"
+      }
+    },
+    "solved_at": "2026-11-03",
+    "statement_md": "Given two strings `ransomNote` and `magazine`, return `true`*if*`ransomNote`*can be constructed by using the letters from*`magazine`*and*`false`*otherwise*.\n\n\n\nEach letter in `magazine` can only be used once in `ransomNote`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: ransomNote = \"a\", magazine = \"b\"\nOutput: false\n```\n\n**Example 2:**\n\n\n\n```\nInput: ransomNote = \"aa\", magazine = \"ab\"\nOutput: false\n```\n\n**Example 3:**\n\n\n\n```\nInput: ransomNote = \"aa\", magazine = \"aab\"\nOutput: true\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= ransomNote.length, magazine.length <= 105`\n - `ransomNote` and `magazine` consist of lowercase English letters.",
+    "title": "Ransom Note"
+  },
+  "9-palindrome-number": {
+    "folder": "9-palindrome-number",
+    "solutions": {
+      "py": {
+        "lang_display": "Python3",
+        "file": "solution.py",
+        "runtime": "21 ms",
+        "runtime_pct": null,
+        "memory": "19.2 MB",
+        "memory_pct": null,
+        "solved_at": "2026-11-12",
+        "submitted": "2026-11-12 19:10 UTC"
+      }
+    },
+    "meta": {
+      "frontend_id": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "difficulty": "Easy",
+      "tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/palindrome-number/"
+    },
+    "statement_md": "Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 121\nOutput: true\nExplanation: 121 reads as 121 from left to right and from right to left.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -121\nOutput: false\nExplanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 10\nOutput: false\nExplanation: Reads 01 from right to left. Therefore it is not a palindrome.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`\n\n\n\n **Follow up:** Could you solve it without converting the integer to a string?",
+    "frontend_id": "9",
+    "title": "Palindrome Number",
+    "slug": "palindrome-number",
     "difficulty": "Easy",
-    "lang_display": "C++",
-    "solved_at": "2026-11-03"
+    "lang_display": "Python3",
+    "solved_at": "2026-11-12"
   }
 }
