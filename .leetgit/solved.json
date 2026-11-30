@@ -33,36 +33,70 @@
     "title": "Unique Number of Occurrences"
   },
   "1480-running-sum-of-1d-array": {
+    "difficulty": "Easy",
     "folder": "1480-running-sum-of-1d-array",
-    "solutions": {
-      "cpp": {
-        "lang_display": "C++",
-        "file": "solution.cpp",
-        "runtime": "0 ms",
-        "runtime_pct": null,
-        "memory": "12.6 MB",
-        "memory_pct": null,
-        "solved_at": "2026-10-28",
-        "submitted": "2026-10-28 12:45 UTC"
-      }
-    },
+    "frontend_id": "1480",
+    "lang_display": "C++",
     "meta": {
-      "frontend_id": "1480",
-      "title": "Running Sum of 1d Array",
-      "slug": "running-sum-of-1d-array",
       "difficulty": "Easy",
+      "frontend_id": "1480",
+      "slug": "running-sum-of-1d-array",
       "tags": [
         "Array",
         "Prefix Sum"
       ],
+      "title": "Running Sum of 1d Array",
       "url": "https://leetcode.com/problems/running-sum-of-1d-array/"
     },
-    "statement_md": "Given an array `nums`. We define a running sum of an array as `runningSum[i] = sum(nums[0]…nums[i])`.\n\n\n\nReturn the running sum of `nums`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,2,3,4]\nOutput: [1,3,6,10]\nExplanation: Running sum is obtained as follows: [1, 1+2, 1+2+3, 1+2+3+4].\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [1,1,1,1,1]\nOutput: [1,2,3,4,5]\nExplanation: Running sum is obtained as follows: [1, 1+1, 1+1+1, 1+1+1+1, 1+1+1+1+1].\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: nums = [3,1,2,10,1]\nOutput: [3,4,6,16,17]\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 1000`\n - `-10^6 <= nums[i] <= 10^6`",
-    "frontend_id": "1480",
-    "title": "Running Sum of 1d Array",
     "slug": "running-sum-of-1d-array",
+    "solutions": {
+      "cpp": {
+        "file": "solution.cpp",
+        "lang_display": "C++",
+        "memory": "12.6 MB",
+        "memory_pct": null,
+        "runtime": "0 ms",
+        "runtime_pct": null,
+        "solved_at": "2026-10-28",
+        "submitted": "2026-10-28 12:45 UTC"
+      }
+    },
+    "solved_at": "2026-10-28",
+    "statement_md": "Given an array `nums`. We define a running sum of an array as `runningSum[i] = sum(nums[0]…nums[i])`.\n\n\n\nReturn the running sum of `nums`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,2,3,4]\nOutput: [1,3,6,10]\nExplanation: Running sum is obtained as follows: [1, 1+2, 1+2+3, 1+2+3+4].\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [1,1,1,1,1]\nOutput: [1,2,3,4,5]\nExplanation: Running sum is obtained as follows: [1, 1+1, 1+1+1, 1+1+1+1, 1+1+1+1+1].\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: nums = [3,1,2,10,1]\nOutput: [3,4,6,16,17]\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 1000`\n - `-10^6 <= nums[i] <= 10^6`",
+    "title": "Running Sum of 1d Array"
+  },
+  "383-ransom-note": {
+    "folder": "383-ransom-note",
+    "solutions": {
+      "cpp": {
+        "lang_display": "C++",
+        "file": "solution.cpp",
+        "runtime": "9 ms",
+        "runtime_pct": null,
+        "memory": "12.6 MB",
+        "memory_pct": null,
+        "solved_at": "2026-11-03",
+        "submitted": "2026-11-03 14:26 UTC"
+      }
+    },
+    "meta": {
+      "frontend_id": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "url": "https://leetcode.com/problems/ransom-note/"
+    },
+    "statement_md": "Given two strings `ransomNote` and `magazine`, return `true`*if*`ransomNote`*can be constructed by using the letters from*`magazine`*and*`false`*otherwise*.\n\n\n\nEach letter in `magazine` can only be used once in `ransomNote`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: ransomNote = \"a\", magazine = \"b\"\nOutput: false\n```\n\n**Example 2:**\n\n\n\n```\nInput: ransomNote = \"aa\", magazine = \"ab\"\nOutput: false\n```\n\n**Example 3:**\n\n\n\n```\nInput: ransomNote = \"aa\", magazine = \"aab\"\nOutput: true\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= ransomNote.length, magazine.length <= 105`\n - `ransomNote` and `magazine` consist of lowercase English letters.",
+    "frontend_id": "383",
+    "title": "Ransom Note",
+    "slug": "ransom-note",
     "difficulty": "Easy",
     "lang_display": "C++",
-    "solved_at": "2026-10-28"
+    "solved_at": "2026-11-03"
   }
 }
