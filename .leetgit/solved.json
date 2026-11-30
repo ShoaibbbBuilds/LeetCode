@@ -100,35 +100,68 @@
     "title": "Ransom Note"
   },
   "9-palindrome-number": {
+    "difficulty": "Easy",
     "folder": "9-palindrome-number",
+    "frontend_id": "9",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "9",
+      "slug": "palindrome-number",
+      "tags": [
+        "Math"
+      ],
+      "title": "Palindrome Number",
+      "url": "https://leetcode.com/problems/palindrome-number/"
+    },
+    "slug": "palindrome-number",
     "solutions": {
       "py": {
-        "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "21 ms",
-        "runtime_pct": null,
+        "lang_display": "Python3",
         "memory": "19.2 MB",
         "memory_pct": null,
+        "runtime": "21 ms",
+        "runtime_pct": null,
         "solved_at": "2026-11-12",
         "submitted": "2026-11-12 19:10 UTC"
       }
     },
+    "solved_at": "2026-11-12",
+    "statement_md": "Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 121\nOutput: true\nExplanation: 121 reads as 121 from left to right and from right to left.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -121\nOutput: false\nExplanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 10\nOutput: false\nExplanation: Reads 01 from right to left. Therefore it is not a palindrome.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`\n\n\n\n **Follow up:** Could you solve it without converting the integer to a string?",
+    "title": "Palindrome Number"
+  },
+  "1295-find-numbers-with-even-number-of-digits": {
+    "folder": "1295-find-numbers-with-even-number-of-digits",
+    "solutions": {
+      "cpp": {
+        "lang_display": "C++",
+        "file": "solution.cpp",
+        "runtime": "0 ms",
+        "runtime_pct": null,
+        "memory": "14.3 MB",
+        "memory_pct": null,
+        "solved_at": "2026-11-03",
+        "submitted": "2026-11-03 14:53 UTC"
+      }
+    },
     "meta": {
-      "frontend_id": "9",
-      "title": "Palindrome Number",
-      "slug": "palindrome-number",
+      "frontend_id": "1295",
+      "title": "Find Numbers with Even Number of Digits",
+      "slug": "find-numbers-with-even-number-of-digits",
       "difficulty": "Easy",
       "tags": [
+        "Array",
         "Math"
       ],
-      "url": "https://leetcode.com/problems/palindrome-number/"
+      "url": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/"
     },
-    "statement_md": "Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 121\nOutput: true\nExplanation: 121 reads as 121 from left to right and from right to left.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -121\nOutput: false\nExplanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 10\nOutput: false\nExplanation: Reads 01 from right to left. Therefore it is not a palindrome.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`\n\n\n\n **Follow up:** Could you solve it without converting the integer to a string?",
-    "frontend_id": "9",
-    "title": "Palindrome Number",
-    "slug": "palindrome-number",
+    "statement_md": "Given an array `nums` of integers, return how many of them contain an **even number** of digits.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [12,345,2,6,7896]\nOutput: 2\nExplanation:\n12 contains 2 digits (even number of digits). \n345 contains 3 digits (odd number of digits). \n2 contains 1 digit (odd number of digits). \n6 contains 1 digit (odd number of digits). \n7896 contains 4 digits (even number of digits). \nTherefore only 12 and 7896 contain an even number of digits.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [555,901,482,1771]\nOutput: 1\nExplanation:\nOnly 1771 contains an even number of digits.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 500`\n - `1 <= nums[i] <= 105`",
+    "frontend_id": "1295",
+    "title": "Find Numbers with Even Number of Digits",
+    "slug": "find-numbers-with-even-number-of-digits",
     "difficulty": "Easy",
-    "lang_display": "Python3",
-    "solved_at": "2026-11-12"
+    "lang_display": "C++",
+    "solved_at": "2026-11-03"
   }
 }
