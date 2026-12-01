@@ -1,4 +1,37 @@
 {
+  "1-two-sum": {
+    "difficulty": "Easy",
+    "folder": "1-two-sum",
+    "frontend_id": "1",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "1",
+      "slug": "two-sum",
+      "tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "title": "Two Sum",
+      "url": "https://leetcode.com/problems/two-sum/"
+    },
+    "slug": "two-sum",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "19.8 MB",
+        "memory_pct": 76.84189999999998,
+        "runtime": "1748 ms",
+        "runtime_pct": 18.30780000000059,
+        "solved_at": "2026-11-30",
+        "submitted": "2026-11-30 14:00 UTC"
+      }
+    },
+    "solved_at": "2026-11-30",
+    "statement_md": "You are given an array of integers `nums` and an integer `target`, return *indices of the two numbers such that they add up to `target`*.\n\n\n\nYou may assume that each input would have ***exactly* one solution**, and you may not use the *same* element twice.\n\n\n\nYou can return the answer in any order.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** `nums = [2,7,11,15], target = 9`\n\n\n\n**Output:** `[0,1]`\n\n\n\n**Explanation:**\n\n\n\nThe sum of `nums[0]` and `nums[1]` is `2 + 7 = 9`, which equals the target. Therefore, the indices `[0, 1]` are returned.\n\n\n\n**Example 2:**\n\n\n\n**Input:** `nums = [3,2,4], target = 6`\n\n\n\n**Output:** `[1,2]`\n\n\n\n**Explanation:**\n\n\n\nThe sum of `nums[1]` and `nums[2]` is `2 + 4 = 6`, which equals the target. Therefore, the indices `[1, 2]` are returned.\n\n\n\n**Example 3:**\n\n\n\n**Input:** `nums = [3,3], target = 6`\n\n\n\n**Output:** `[0,1]`\n\n\n\n**Explanation:**\n\n\n\nThe sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Therefore, the indices `[0, 1]` are returned.\n\n\n\n\n\n**Constraints:**\n\n\n - `2 <= nums.length <= 104`\n - `-109 <= nums[i] <= 109`\n - `-109 <= target <= 109`\n - **Only one valid answer exists.**\n\n\n\n **Follow-up:**Can you come up with an algorithm that is less than `O(n2)` time complexity?",
+    "title": "Two Sum"
+  },
   "1207-unique-number-of-occurrences": {
     "difficulty": "Easy",
     "folder": "1207-unique-number-of-occurrences",
@@ -164,37 +197,38 @@
     "statement_md": "Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 121\nOutput: true\nExplanation: 121 reads as 121 from left to right and from right to left.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -121\nOutput: false\nExplanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 10\nOutput: false\nExplanation: Reads 01 from right to left. Therefore it is not a palindrome.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`\n\n\n\n **Follow up:** Could you solve it without converting the integer to a string?",
     "title": "Palindrome Number"
   },
-  "1-two-sum": {
-    "folder": "1-two-sum",
+  "242-valid-anagram": {
+    "folder": "242-valid-anagram",
     "solutions": {
       "py": {
         "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "1748 ms",
-        "runtime_pct": 18.30780000000059,
-        "memory": "19.8 MB",
-        "memory_pct": 76.84189999999998,
-        "solved_at": "2026-11-30",
-        "submitted": "2026-11-30 14:00 UTC"
+        "runtime": "18 ms",
+        "runtime_pct": null,
+        "memory": "20.2 MB",
+        "memory_pct": null,
+        "solved_at": "2026-11-15",
+        "submitted": "2026-11-15 18:12 UTC"
       }
     },
     "meta": {
-      "frontend_id": "1",
-      "title": "Two Sum",
-      "slug": "two-sum",
+      "frontend_id": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
       "difficulty": "Easy",
       "tags": [
-        "Array",
-        "Hash Table"
+        "Hash Table",
+        "String",
+        "Sorting"
       ],
-      "url": "https://leetcode.com/problems/two-sum/"
+      "url": "https://leetcode.com/problems/valid-anagram/"
     },
-    "statement_md": "You are given an array of integers `nums` and an integer `target`, return *indices of the two numbers such that they add up to `target`*.\n\n\n\nYou may assume that each input would have ***exactly* one solution**, and you may not use the *same* element twice.\n\n\n\nYou can return the answer in any order.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** `nums = [2,7,11,15], target = 9`\n\n\n\n**Output:** `[0,1]`\n\n\n\n**Explanation:**\n\n\n\nThe sum of `nums[0]` and `nums[1]` is `2 + 7 = 9`, which equals the target. Therefore, the indices `[0, 1]` are returned.\n\n\n\n**Example 2:**\n\n\n\n**Input:** `nums = [3,2,4], target = 6`\n\n\n\n**Output:** `[1,2]`\n\n\n\n**Explanation:**\n\n\n\nThe sum of `nums[1]` and `nums[2]` is `2 + 4 = 6`, which equals the target. Therefore, the indices `[1, 2]` are returned.\n\n\n\n**Example 3:**\n\n\n\n**Input:** `nums = [3,3], target = 6`\n\n\n\n**Output:** `[0,1]`\n\n\n\n**Explanation:**\n\n\n\nThe sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Therefore, the indices `[0, 1]` are returned.\n\n\n\n\n\n**Constraints:**\n\n\n - `2 <= nums.length <= 104`\n - `-109 <= nums[i] <= 109`\n - `-109 <= target <= 109`\n - **Only one valid answer exists.**\n\n\n\n **Follow-up:**Can you come up with an algorithm that is less than `O(n2)` time complexity?",
-    "frontend_id": "1",
-    "title": "Two Sum",
-    "slug": "two-sum",
+    "statement_md": "Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"anagram\", t = \"nagaram\"\n\n\n\n**Output:** true\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"rat\", t = \"car\"\n\n\n\n**Output:** false\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length, t.length <= 5 * 104`\n - `s` and `t` consist of lowercase English letters.\n\n\n\n\n\n**Follow up:** What if the inputs contain Unicode characters? How would you adapt your solution to such a case?",
+    "frontend_id": "242",
+    "title": "Valid Anagram",
+    "slug": "valid-anagram",
     "difficulty": "Easy",
     "lang_display": "Python3",
-    "solved_at": "2026-11-30"
+    "solved_at": "2026-11-15"
   }
 }

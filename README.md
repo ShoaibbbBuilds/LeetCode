@@ -2,12 +2,13 @@
 
 Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 
-**Solved: 6** (Easy: 6, Medium: 0, Hard: 0)
+**Solved: 7** (Easy: 7, Medium: 0, Hard: 0)
 
 | # | Title | Difficulty | Language |
 | --- | --- | --- | --- |
 | 1 | [Two Sum](1-two-sum/) | Easy | Python3 |
 | 9 | [Palindrome Number](9-palindrome-number/) | Easy | Python3 |
+| 242 | [Valid Anagram](242-valid-anagram/) | Easy | Python3 |
 | 383 | [Ransom Note](383-ransom-note/) | Easy | C++ |
 | 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/) | Easy | Python3 |
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | C++ |
