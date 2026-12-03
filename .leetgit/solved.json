@@ -165,6 +165,39 @@
     "statement_md": "Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"anagram\", t = \"nagaram\"\n\n\n\n**Output:** true\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"rat\", t = \"car\"\n\n\n\n**Output:** false\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length, t.length <= 5 * 104`\n - `s` and `t` consist of lowercase English letters.\n\n\n\n\n\n**Follow up:** What if the inputs contain Unicode characters? How would you adapt your solution to such a case?",
     "title": "Valid Anagram"
   },
+  "26-remove-duplicates-from-sorted-array": {
+    "difficulty": "Easy",
+    "folder": "26-remove-duplicates-from-sorted-array",
+    "frontend_id": "26",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "26",
+      "slug": "remove-duplicates-from-sorted-array",
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "title": "Remove Duplicates from Sorted Array",
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+    },
+    "slug": "remove-duplicates-from-sorted-array",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "20.4 MB",
+        "memory_pct": 46.63390000000001,
+        "runtime": "3 ms",
+        "runtime_pct": 30.694,
+        "solved_at": "2026-12-02",
+        "submitted": "2026-12-02 08:32 UTC"
+      }
+    },
+    "solved_at": "2026-12-02",
+    "statement_md": "You are given an integer array `nums` sorted in **non-decreasing order**. Let `k` be the number of distinct elements in `nums`.\n\n\n\nYour task is to:\n\n\n - Modify `nums` [**in-place**](https://en.wikipedia.org/wiki/In-place_algorithm) so that its first `k` elements contain each distinct value exactly once, in sorted order.\n - Return `k`.\n\n\n\nOnly the first `k` elements of `nums` are checked. The remaining elements can have any value, and you do not need to change the length of the array.\n\n\n\n**Custom Judge:**\n\n\n\nThe judge will test your solution with the following code:\n\n\n\n```\nint[] nums = [...]; // Input array\nint[] expectedNums = [...]; // The expected answer with correct length\n\nint k = removeDuplicates(nums); // Calls your implementation\n\nassert k == expectedNums.length;\nfor (int i = 0; i < k; i++) {\n    assert nums[i] == expectedNums[i];\n}\n```\n\n\n\nIf all assertions pass, then your solution will be **accepted**.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,1,2]\nOutput: 2, nums = [1,2,_]\nExplanation: Your function should return k = 2, with the first two elements of nums being 1 and 2 respectively.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [0,0,1,1,1,2,2,3,3,4]\nOutput: 5, nums = [0,1,2,3,4,_,_,_,_,_]\nExplanation: Your function should return k = 5, with the first five elements of nums being 0, 1, 2, 3, and 4 respectively.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 3 * 104`\n - `-100 <= nums[i] <= 100`\n - `nums` is sorted in **non-decreasing** order.",
+    "title": "Remove Duplicates from Sorted Array"
+  },
   "383-ransom-note": {
     "difficulty": "Easy",
     "folder": "383-ransom-note",
@@ -231,37 +264,38 @@
     "statement_md": "Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 121\nOutput: true\nExplanation: 121 reads as 121 from left to right and from right to left.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -121\nOutput: false\nExplanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 10\nOutput: false\nExplanation: Reads 01 from right to left. Therefore it is not a palindrome.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`\n\n\n\n **Follow up:** Could you solve it without converting the integer to a string?",
     "title": "Palindrome Number"
   },
-  "26-remove-duplicates-from-sorted-array": {
-    "folder": "26-remove-duplicates-from-sorted-array",
+  "189-rotate-array": {
+    "folder": "189-rotate-array",
     "solutions": {
       "py": {
         "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "3 ms",
-        "runtime_pct": 30.694,
-        "memory": "20.4 MB",
-        "memory_pct": 46.63390000000001,
-        "solved_at": "2026-12-02",
-        "submitted": "2026-12-02 08:32 UTC"
+        "runtime": "128 ms",
+        "runtime_pct": 45.82279999999997,
+        "memory": "35.2 MB",
+        "memory_pct": 35.838799999999935,
+        "solved_at": "2026-12-03",
+        "submitted": "2026-12-03 08:49 UTC"
       }
     },
     "meta": {
-      "frontend_id": "26",
-      "title": "Remove Duplicates from Sorted Array",
-      "slug": "remove-duplicates-from-sorted-array",
-      "difficulty": "Easy",
+      "frontend_id": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "difficulty": "Medium",
       "tags": [
         "Array",
+        "Math",
         "Two Pointers"
       ],
-      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+      "url": "https://leetcode.com/problems/rotate-array/"
     },
-    "statement_md": "You are given an integer array `nums` sorted in **non-decreasing order**. Let `k` be the number of distinct elements in `nums`.\n\n\n\nYour task is to:\n\n\n - Modify `nums` [**in-place**](https://en.wikipedia.org/wiki/In-place_algorithm) so that its first `k` elements contain each distinct value exactly once, in sorted order.\n - Return `k`.\n\n\n\nOnly the first `k` elements of `nums` are checked. The remaining elements can have any value, and you do not need to change the length of the array.\n\n\n\n**Custom Judge:**\n\n\n\nThe judge will test your solution with the following code:\n\n\n\n```\nint[] nums = [...]; // Input array\nint[] expectedNums = [...]; // The expected answer with correct length\n\nint k = removeDuplicates(nums); // Calls your implementation\n\nassert k == expectedNums.length;\nfor (int i = 0; i < k; i++) {\n    assert nums[i] == expectedNums[i];\n}\n```\n\n\n\nIf all assertions pass, then your solution will be **accepted**.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,1,2]\nOutput: 2, nums = [1,2,_]\nExplanation: Your function should return k = 2, with the first two elements of nums being 1 and 2 respectively.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [0,0,1,1,1,2,2,3,3,4]\nOutput: 5, nums = [0,1,2,3,4,_,_,_,_,_]\nExplanation: Your function should return k = 5, with the first five elements of nums being 0, 1, 2, 3, and 4 respectively.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 3 * 104`\n - `-100 <= nums[i] <= 100`\n - `nums` is sorted in **non-decreasing** order.",
-    "frontend_id": "26",
-    "title": "Remove Duplicates from Sorted Array",
-    "slug": "remove-duplicates-from-sorted-array",
-    "difficulty": "Easy",
+    "statement_md": "Given an integer array `nums`, rotate the array to the right by `k` steps, where `k` is non-negative.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,2,3,4,5,6,7], k = 3\nOutput: [5,6,7,1,2,3,4]\nExplanation:\nrotate 1 steps to the right: [7,1,2,3,4,5,6]\nrotate 2 steps to the right: [6,7,1,2,3,4,5]\nrotate 3 steps to the right: [5,6,7,1,2,3,4]\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [-1,-100,3,99], k = 2\nOutput: [3,99,-1,-100]\nExplanation:\nrotate 1 steps to the right: [99,-1,-100,3]\nrotate 2 steps to the right: [3,99,-1,-100]\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 105`\n - `-231 <= nums[i] <= 231 - 1`\n - `0 <= k <= 105`\n\n\n\n\n\n**Follow up:**\n\n\n - Try to come up with as many solutions as you can. There are at least **three** different ways to solve this problem.\n - Could you do it in-place with `O(1)` extra space?",
+    "frontend_id": "189",
+    "title": "Rotate Array",
+    "slug": "rotate-array",
+    "difficulty": "Medium",
     "lang_display": "Python3",
-    "solved_at": "2026-12-02"
+    "solved_at": "2026-12-03"
   }
 }
