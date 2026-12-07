@@ -2,7 +2,7 @@
 
 Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 
-**Solved: 9** (Easy: 8, Medium: 1, Hard: 0)
+**Solved: 10** (Easy: 9, Medium: 1, Hard: 0)
 
 | # | Title | Difficulty | Language |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@ Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | Python3 |
 | 189 | [Rotate Array](189-rotate-array/) | Medium | Python3 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | Python3 |
+| 283 | [Move Zeroes](283-move-zeroes/) | Easy | Python3 |
 | 383 | [Ransom Note](383-ransom-note/) | Easy | C++ |
 | 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/) | Easy | Python3 |
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | C++ |
