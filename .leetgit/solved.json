@@ -232,6 +232,43 @@
     "statement_md": "You are given an integer array `nums` sorted in **non-decreasing order**. Let `k` be the number of distinct elements in `nums`.\n\n\n\nYour task is to:\n\n\n - Modify `nums` [**in-place**](https://en.wikipedia.org/wiki/In-place_algorithm) so that its first `k` elements contain each distinct value exactly once, in sorted order.\n - Return `k`.\n\n\n\nOnly the first `k` elements of `nums` are checked. The remaining elements can have any value, and you do not need to change the length of the array.\n\n\n\n**Custom Judge:**\n\n\n\nThe judge will test your solution with the following code:\n\n\n\n```\nint[] nums = [...]; // Input array\nint[] expectedNums = [...]; // The expected answer with correct length\n\nint k = removeDuplicates(nums); // Calls your implementation\n\nassert k == expectedNums.length;\nfor (int i = 0; i < k; i++) {\n    assert nums[i] == expectedNums[i];\n}\n```\n\n\n\nIf all assertions pass, then your solution will be **accepted**.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,1,2]\nOutput: 2, nums = [1,2,_]\nExplanation: Your function should return k = 2, with the first two elements of nums being 1 and 2 respectively.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [0,0,1,1,1,2,2,3,3,4]\nOutput: 5, nums = [0,1,2,3,4,_,_,_,_,_]\nExplanation: Your function should return k = 5, with the first five elements of nums being 0, 1, 2, 3, and 4 respectively.\nIt does not matter what you leave beyond the returned k (hence they are underscores).\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 3 * 104`\n - `-100 <= nums[i] <= 100`\n - `nums` is sorted in **non-decreasing** order.",
     "title": "Remove Duplicates from Sorted Array"
   },
+  "268-missing-number": {
+    "difficulty": "Easy",
+    "folder": "268-missing-number",
+    "frontend_id": "268",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "268",
+      "slug": "missing-number",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Binary Search",
+        "Bit Manipulation",
+        "Sorting"
+      ],
+      "title": "Missing Number",
+      "url": "https://leetcode.com/problems/missing-number/"
+    },
+    "slug": "missing-number",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "20.7 MB",
+        "memory_pct": 10.139500000000025,
+        "runtime": "10 ms",
+        "runtime_pct": 25.991300000000003,
+        "solved_at": "2026-12-24",
+        "submitted": "2026-12-24 09:52 UTC"
+      }
+    },
+    "solved_at": "2026-12-24",
+    "statement_md": "Given an array `nums` containing `n` distinct numbers in the range `[0, n]`, return *the only number in the range that is missing from the array.*\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** nums = [3,0,1]\n\n\n\n**Output:** 2\n\n\n\n**Explanation:**\n\n\n\n`n = 3` since there are 3 numbers, so all numbers are in the range `[0,3]`. 2 is the missing number in the range since it does not appear in `nums`.\n\n\n\n**Example 2:**\n\n\n\n**Input:** nums = [0,1]\n\n\n\n**Output:** 2\n\n\n\n**Explanation:**\n\n\n\n`n = 2` since there are 2 numbers, so all numbers are in the range `[0,2]`. 2 is the missing number in the range since it does not appear in `nums`.\n\n\n\n**Example 3:**\n\n\n\n**Input:** nums = [9,6,4,2,3,5,7,0,1]\n\n\n\n**Output:** 8\n\n\n\n**Explanation:**\n\n\n\n`n = 9` since there are 9 numbers, so all numbers are in the range `[0,9]`. 8 is the missing number in the range since it does not appear in `nums`.\n\n\n\n\n\n\n\n\n\n**Constraints:**\n\n\n - `n == nums.length`\n - `1 <= n <= 104`\n - `0 <= nums[i] <= n`\n - All the numbers of `nums` are **unique**.\n\n\n\n\n\n**Follow up:** Could you implement a solution using only `O(1)` extra space complexity and `O(n)` runtime complexity?",
+    "title": "Missing Number"
+  },
   "283-move-zeroes": {
     "difficulty": "Easy",
     "folder": "283-move-zeroes",
@@ -331,41 +368,36 @@
     "statement_md": "Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 121\nOutput: true\nExplanation: 121 reads as 121 from left to right and from right to left.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -121\nOutput: false\nExplanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 10\nOutput: false\nExplanation: Reads 01 from right to left. Therefore it is not a palindrome.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`\n\n\n\n **Follow up:** Could you solve it without converting the integer to a string?",
     "title": "Palindrome Number"
   },
-  "268-missing-number": {
-    "folder": "268-missing-number",
+  "485-max-consecutive-ones": {
+    "folder": "485-max-consecutive-ones",
     "solutions": {
       "py": {
         "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "10 ms",
-        "runtime_pct": 25.991300000000003,
-        "memory": "20.7 MB",
-        "memory_pct": 10.139500000000025,
-        "solved_at": "2026-12-24",
-        "submitted": "2026-12-24 09:52 UTC"
+        "runtime": "15 ms",
+        "runtime_pct": 65.64770000000001,
+        "memory": "21.8 MB",
+        "memory_pct": 63.42380000000002,
+        "solved_at": "2026-12-25",
+        "submitted": "2026-12-25 12:14 UTC"
       }
     },
     "meta": {
-      "frontend_id": "268",
-      "title": "Missing Number",
-      "slug": "missing-number",
+      "frontend_id": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
       "difficulty": "Easy",
       "tags": [
-        "Array",
-        "Hash Table",
-        "Math",
-        "Binary Search",
-        "Bit Manipulation",
-        "Sorting"
+        "Array"
       ],
-      "url": "https://leetcode.com/problems/missing-number/"
+      "url": "https://leetcode.com/problems/max-consecutive-ones/"
     },
-    "statement_md": "Given an array `nums` containing `n` distinct numbers in the range `[0, n]`, return *the only number in the range that is missing from the array.*\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** nums = [3,0,1]\n\n\n\n**Output:** 2\n\n\n\n**Explanation:**\n\n\n\n`n = 3` since there are 3 numbers, so all numbers are in the range `[0,3]`. 2 is the missing number in the range since it does not appear in `nums`.\n\n\n\n**Example 2:**\n\n\n\n**Input:** nums = [0,1]\n\n\n\n**Output:** 2\n\n\n\n**Explanation:**\n\n\n\n`n = 2` since there are 2 numbers, so all numbers are in the range `[0,2]`. 2 is the missing number in the range since it does not appear in `nums`.\n\n\n\n**Example 3:**\n\n\n\n**Input:** nums = [9,6,4,2,3,5,7,0,1]\n\n\n\n**Output:** 8\n\n\n\n**Explanation:**\n\n\n\n`n = 9` since there are 9 numbers, so all numbers are in the range `[0,9]`. 8 is the missing number in the range since it does not appear in `nums`.\n\n\n\n\n\n\n\n\n\n**Constraints:**\n\n\n - `n == nums.length`\n - `1 <= n <= 104`\n - `0 <= nums[i] <= n`\n - All the numbers of `nums` are **unique**.\n\n\n\n\n\n**Follow up:** Could you implement a solution using only `O(1)` extra space complexity and `O(n)` runtime complexity?",
-    "frontend_id": "268",
-    "title": "Missing Number",
-    "slug": "missing-number",
+    "statement_md": "Given a binary array `nums`, return *the maximum number of consecutive*`1`*'s in the array*.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,1,0,1,1,1]\nOutput: 3\nExplanation: The first two digits or the last three digits are consecutive 1s. The maximum number of consecutive 1s is 3.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [1,0,1,1,0,1]\nOutput: 2\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 105`\n - `nums[i]` is either `0` or `1`.",
+    "frontend_id": "485",
+    "title": "Max Consecutive Ones",
+    "slug": "max-consecutive-ones",
     "difficulty": "Easy",
     "lang_display": "Python3",
-    "solved_at": "2026-12-24"
+    "solved_at": "2026-12-25"
   }
 }

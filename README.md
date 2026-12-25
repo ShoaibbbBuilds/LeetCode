@@ -2,7 +2,7 @@
 
 Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 
-**Solved: 11** (Easy: 10, Medium: 1, Hard: 0)
+**Solved: 12** (Easy: 11, Medium: 1, Hard: 0)
 
 | # | Title | Difficulty | Language |
 | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 | 268 | [Missing Number](268-missing-number/) | Easy | Python3 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | Python3 |
 | 383 | [Ransom Note](383-ransom-note/) | Easy | C++ |
+| 485 | [Max Consecutive Ones](485-max-consecutive-ones/) | Easy | Python3 |
 | 1207 | [Unique Number of Occurrences](1207-unique-number-of-occurrences/) | Easy | Python3 |
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | C++ |
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | C++ |
