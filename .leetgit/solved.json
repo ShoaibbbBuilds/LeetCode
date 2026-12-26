@@ -5,30 +5,30 @@
     "frontend_id": "1",
     "lang_display": "Python3",
     "meta": {
-      "difficulty": "Easy",
       "frontend_id": "1",
+      "title": "Two Sum",
       "slug": "two-sum",
+      "difficulty": "Easy",
       "tags": [
         "Array",
         "Hash Table"
       ],
-      "title": "Two Sum",
       "url": "https://leetcode.com/problems/two-sum/"
     },
     "slug": "two-sum",
     "solutions": {
       "py": {
-        "file": "solution.py",
         "lang_display": "Python3",
-        "memory": "19.8 MB",
-        "memory_pct": 76.84189999999998,
-        "runtime": "1748 ms",
-        "runtime_pct": 18.30780000000059,
-        "solved_at": "2026-11-30",
-        "submitted": "2026-11-30 14:00 UTC"
+        "file": "solution.py",
+        "runtime": "0 ms",
+        "runtime_pct": 100,
+        "memory": "20.4 MB",
+        "memory_pct": 38.1083,
+        "solved_at": "2026-12-26",
+        "submitted": "2026-12-26 09:41 UTC"
       }
     },
-    "solved_at": "2026-11-30",
+    "solved_at": "2026-12-26",
     "statement_md": "You are given an array of integers `nums` and an integer `target`, return *indices of the two numbers such that they add up to `target`*.\n\n\n\nYou may assume that each input would have ***exactly* one solution**, and you may not use the *same* element twice.\n\n\n\nYou can return the answer in any order.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** `nums = [2,7,11,15], target = 9`\n\n\n\n**Output:** `[0,1]`\n\n\n\n**Explanation:**\n\n\n\nThe sum of `nums[0]` and `nums[1]` is `2 + 7 = 9`, which equals the target. Therefore, the indices `[0, 1]` are returned.\n\n\n\n**Example 2:**\n\n\n\n**Input:** `nums = [3,2,4], target = 6`\n\n\n\n**Output:** `[1,2]`\n\n\n\n**Explanation:**\n\n\n\nThe sum of `nums[1]` and `nums[2]` is `2 + 4 = 6`, which equals the target. Therefore, the indices `[1, 2]` are returned.\n\n\n\n**Example 3:**\n\n\n\n**Input:** `nums = [3,3], target = 6`\n\n\n\n**Output:** `[0,1]`\n\n\n\n**Explanation:**\n\n\n\nThe sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Therefore, the indices `[0, 1]` are returned.\n\n\n\n\n\n**Constraints:**\n\n\n - `2 <= nums.length <= 104`\n - `-109 <= nums[i] <= 109`\n - `-109 <= target <= 109`\n - **Only one valid answer exists.**\n\n\n\n **Follow-up:**Can you come up with an algorithm that is less than `O(n2)` time complexity?",
     "title": "Two Sum"
   },
@@ -336,6 +336,38 @@
     "statement_md": "Given two strings `ransomNote` and `magazine`, return `true`*if*`ransomNote`*can be constructed by using the letters from*`magazine`*and*`false`*otherwise*.\n\n\n\nEach letter in `magazine` can only be used once in `ransomNote`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: ransomNote = \"a\", magazine = \"b\"\nOutput: false\n```\n\n**Example 2:**\n\n\n\n```\nInput: ransomNote = \"aa\", magazine = \"ab\"\nOutput: false\n```\n\n**Example 3:**\n\n\n\n```\nInput: ransomNote = \"aa\", magazine = \"aab\"\nOutput: true\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= ransomNote.length, magazine.length <= 105`\n - `ransomNote` and `magazine` consist of lowercase English letters.",
     "title": "Ransom Note"
   },
+  "485-max-consecutive-ones": {
+    "difficulty": "Easy",
+    "folder": "485-max-consecutive-ones",
+    "frontend_id": "485",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "485",
+      "slug": "max-consecutive-ones",
+      "tags": [
+        "Array"
+      ],
+      "title": "Max Consecutive Ones",
+      "url": "https://leetcode.com/problems/max-consecutive-ones/"
+    },
+    "slug": "max-consecutive-ones",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "21.8 MB",
+        "memory_pct": 63.42380000000002,
+        "runtime": "15 ms",
+        "runtime_pct": 65.64770000000001,
+        "solved_at": "2026-12-25",
+        "submitted": "2026-12-25 12:14 UTC"
+      }
+    },
+    "solved_at": "2026-12-25",
+    "statement_md": "Given a binary array `nums`, return *the maximum number of consecutive*`1`*'s in the array*.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,1,0,1,1,1]\nOutput: 3\nExplanation: The first two digits or the last three digits are consecutive 1s. The maximum number of consecutive 1s is 3.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [1,0,1,1,0,1]\nOutput: 2\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 105`\n - `nums[i]` is either `0` or `1`.",
+    "title": "Max Consecutive Ones"
+  },
   "9-palindrome-number": {
     "difficulty": "Easy",
     "folder": "9-palindrome-number",
@@ -367,37 +399,5 @@
     "solved_at": "2026-11-12",
     "statement_md": "Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 121\nOutput: true\nExplanation: 121 reads as 121 from left to right and from right to left.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -121\nOutput: false\nExplanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 10\nOutput: false\nExplanation: Reads 01 from right to left. Therefore it is not a palindrome.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`\n\n\n\n **Follow up:** Could you solve it without converting the integer to a string?",
     "title": "Palindrome Number"
-  },
-  "485-max-consecutive-ones": {
-    "folder": "485-max-consecutive-ones",
-    "solutions": {
-      "py": {
-        "lang_display": "Python3",
-        "file": "solution.py",
-        "runtime": "15 ms",
-        "runtime_pct": 65.64770000000001,
-        "memory": "21.8 MB",
-        "memory_pct": 63.42380000000002,
-        "solved_at": "2026-12-25",
-        "submitted": "2026-12-25 12:14 UTC"
-      }
-    },
-    "meta": {
-      "frontend_id": "485",
-      "title": "Max Consecutive Ones",
-      "slug": "max-consecutive-ones",
-      "difficulty": "Easy",
-      "tags": [
-        "Array"
-      ],
-      "url": "https://leetcode.com/problems/max-consecutive-ones/"
-    },
-    "statement_md": "Given a binary array `nums`, return *the maximum number of consecutive*`1`*'s in the array*.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,1,0,1,1,1]\nOutput: 3\nExplanation: The first two digits or the last three digits are consecutive 1s. The maximum number of consecutive 1s is 3.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [1,0,1,1,0,1]\nOutput: 2\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 105`\n - `nums[i]` is either `0` or `1`.",
-    "frontend_id": "485",
-    "title": "Max Consecutive Ones",
-    "slug": "max-consecutive-ones",
-    "difficulty": "Easy",
-    "lang_display": "Python3",
-    "solved_at": "2026-12-25"
   }
 }
